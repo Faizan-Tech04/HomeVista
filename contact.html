@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | HomeVista Realty</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            dark: '#0f172a'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-primary">HomeVista</h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="index.html" class="hover:text-primary">Home</a></li>
+      <li><a href="properties.html" class="hover:text-primary">Properties</a></li>
+      <li><a href="about.html" class="hover:text-primary">About</a></li>
+      <li><a href="contact.html" class="text-primary">Contact</a></li>
+    </ul>
+
+    <!-- CTA -->
+    <a href="contact.html"
+       class="hidden md:inline-block bg-primary text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+      Contact Agent
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+  </div>
+</nav>
+
+<!-- ================= MOBILE MENU ================= -->
+<div id="mobile-menu" class="hidden md:hidden bg-white shadow">
+  <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="properties.html">Properties</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="text-primary">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="pt-32 pb-20">
+  <div class="max-w-xl mx-auto px-6 bg-white p-8 rounded-xl shadow">
+
+    <h2 class="text-3xl font-bold mb-6 text-center">
+      Contact <span class="text-primary">Us</span>
+    </h2>
+
+    <form onsubmit="sendWhatsApp(event)" class="space-y-4">
+
+      <input id="name" type="text" placeholder="Your Name" required
+        class="w-full border px-4 py-2 rounded-lg focus:ring-2 focus:ring-primary outline-none" />
+
+      <input id="phone" type="text" placeholder="Phone Number" required
+        class="w-full border px-4 py-2 rounded-lg focus:ring-2 focus:ring-primary outline-none" />
+
+      <textarea id="message" placeholder="Your Requirement" required
+        class="w-full border px-4 py-2 rounded-lg focus:ring-2 focus:ring-primary outline-none"></textarea>
+
+      <button type="submit"
+        class="w-full bg-primary text-white py-3 rounded-lg font-semibold
+               transition hover:bg-blue-700 hover:scale-105">
+        Send on WhatsApp
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-gray-300 py-6 text-center">
+  <p>© 2026 HomeVista Realty. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  function sendWhatsApp(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const msg = document.getElementById("message").value;
+
+    const url =
+      `https://wa.me/919326885033?text=` +
+      `Name: ${name}%0A` +
+      `Phone: ${phone}%0A` +
+      `Message: ${msg}`;
+
+    window.open(url, "_blank");
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties | HomeVista Realty</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            dark: '#0f172a'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-primary">HomeVista</h1>
+
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html" class="text-primary">Properties</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="contact.html"
+       class="hidden md:inline-block bg-primary text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+      Contact Agent
+    </a>
+
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu" class="hidden md:hidden bg-white shadow">
+  <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="properties.html" class="text-primary">Properties</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= HEADER ================= -->
+<section class="pt-32 pb-16 bg-blue-50 text-center">
+  <h2 class="text-4xl font-bold mb-4">
+    Available <span class="text-primary">Properties</span>
+  </h2>
+  <p class="text-gray-600">
+    Explore premium homes and investment opportunities.
+  </p>
+</section>
+
+<!-- ================= PROPERTIES ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- PROPERTY CARD (SAME STRUCTURE FOR ALL) -->
+
+      <!-- 1 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Luxury Villa</h3>
+          <p class="text-gray-600">📍 Mumbai</p>
+          <p class="text-primary font-bold mb-4">₹2.5 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Luxury%20Villa%20Mumbai"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Modern Apartment</h3>
+          <p class="text-gray-600">📍 Pune</p>
+          <p class="text-primary font-bold mb-4">₹95 Lakh</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Modern%20Apartment%20Pune"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Family Home</h3>
+          <p class="text-gray-600">📍 Bangalore</p>
+          <p class="text-primary font-bold mb-4">₹1.3 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Family%20Home%20Bangalore"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Beachside Villa</h3>
+          <p class="text-gray-600">📍 Goa</p>
+          <p class="text-primary font-bold mb-4">₹3.8 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Beachside%20Villa%20Goa"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Penthouse Suite</h3>
+          <p class="text-gray-600">📍 Delhi</p>
+          <p class="text-primary font-bold mb-4">₹4.2 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Penthouse%20Delhi"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Luxury Bungalow</h3>
+          <p class="text-gray-600">📍 Ahmedabad</p>
+          <p class="text-primary font-bold mb-4">₹1.9 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Luxury%20Bungalow%20Ahmedabad"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Smart City Flat</h3>
+          <p class="text-gray-600">📍 Hyderabad</p>
+          <p class="text-primary font-bold mb-4">₹85 Lakh</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Smart%20City%20Flat%20Hyderabad"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Lake View Home</h3>
+          <p class="text-gray-600">📍 Udaipur</p>
+          <p class="text-primary font-bold mb-4">₹1.6 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Lake%20View%20Home%20Udaipur"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1592595896616-c37162298647"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Studio Apartment</h3>
+          <p class="text-gray-600">📍 Noida</p>
+          <p class="text-primary font-bold mb-4">₹55 Lakh</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Studio%20Apartment%20Noida"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="bg-white rounded-xl shadow hover:-translate-y-2 transition">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d"
+             class="h-56 w-full object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-bold">Luxury Farmhouse</h3>
+          <p class="text-gray-600">📍 Lonavala</p>
+          <p class="text-primary font-bold mb-4">₹5.5 Cr</p>
+
+          <a href="property.html"
+             class="block mb-3 text-center border border-primary text-primary py-2 rounded-lg
+                    hover:bg-primary hover:text-white transition">
+            View Details
+          </a>
+
+          <a href="https://wa.me/919326885033?text=Interested%20in%20Luxury%20Farmhouse%20Lonavala"
+             class="block bg-primary text-white text-center py-2 rounded-lg">
+            WhatsApp Enquiry
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-gray-300 py-6 text-center">
+  <p>© 2026 HomeVista Realty. All rights reserved.</p>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  menuBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+</script>
+
+</body>
+</html>

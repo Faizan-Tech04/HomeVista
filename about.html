@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | HomeVista Realty</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            dark: '#0f172a'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-white shadow fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-primary hover:scale-105 transition">
+      HomeVista
+    </h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+      <li><a href="properties.html" class="hover:text-primary transition">Properties</a></li>
+      <li><a href="about.html" class="text-primary">About</a></li>
+      <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+    </ul>
+
+    <!-- Mobile Button -->
+    <button id="menu-btn"
+      class="md:hidden text-2xl transition hover:scale-110">☰</button>
+
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-white shadow">
+  <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+    <li><a href="index.html" class="hover:text-primary">Home</a></li>
+    <li><a href="properties.html" class="hover:text-primary">Properties</a></li>
+    <li><a href="about.html" class="text-primary">About</a></li>
+    <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="pt-32 pb-20 bg-blue-50">
+  <div class="max-w-6xl mx-auto px-6 text-center
+              transition hover:scale-[1.01]">
+
+    <h2 class="text-4xl font-bold mb-6">
+      About <span class="text-primary">HomeVista Realty</span>
+    </h2>
+
+    <p class="text-gray-600 max-w-3xl mx-auto">
+      A modern real estate consultancy built on trust, transparency,
+      and a commitment to helping people make confident property decisions.
+    </p>
+
+  </div>
+</section>
+
+<!-- ================= OUR STORY ================= -->
+<section class="py-20">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <div class="transition hover:-translate-y-2">
+      <h3 class="text-3xl font-bold mb-4">Our Story</h3>
+      <p class="text-gray-600 mb-4">
+        HomeVista was founded with one goal — to simplify real estate
+        by removing confusion, hidden costs, and uncertainty.
+      </p>
+      <p class="text-gray-600">
+        Today, we help families and investors discover verified properties
+        with expert guidance at every step.
+      </p>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow
+                transition hover:-translate-y-2 hover:shadow-2xl">
+      <ul class="space-y-4 text-gray-700 font-medium">
+        <li>✔ 500+ Properties Sold</li>
+        <li>✔ 1000+ Happy Clients</li>
+        <li>✔ 10+ Cities Covered</li>
+        <li>✔ 8+ Years of Experience</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CORE VALUES ================= -->
+<section class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h3 class="text-3xl font-bold mb-12">
+      Our <span class="text-primary">Core Values</span>
+    </h3>
+
+    <div class="grid md:grid-cols-4 gap-8">
+
+      <!-- Card -->
+      <div class="bg-white p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h4 class="font-bold mb-2">Integrity</h4>
+        <p class="text-sm text-gray-600">
+          Honest advice & ethical practices.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h4 class="font-bold mb-2">Transparency</h4>
+        <p class="text-sm text-gray-600">
+          Clear pricing & verified documents.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h4 class="font-bold mb-2">Client First</h4>
+        <p class="text-sm text-gray-600">
+          Your goals come before commissions.
+        </p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h4 class="font-bold mb-2">Expertise</h4>
+        <p class="text-sm text-gray-600">
+          Market knowledge you can trust.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= MISSION & VISION ================= -->
+<section class="py-20 bg-blue-50">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+
+    <div class="bg-white p-8 rounded-xl shadow
+                transition hover:-translate-y-2 hover:shadow-2xl">
+      <h3 class="text-2xl font-bold mb-3">🎯 Our Mission</h3>
+      <p class="text-gray-600">
+        To provide verified listings, expert guidance,
+        and seamless property experiences for every client.
+      </p>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow
+                transition hover:-translate-y-2 hover:shadow-2xl">
+      <h3 class="text-2xl font-bold mb-3">🚀 Our Vision</h3>
+      <p class="text-gray-600">
+        To become India’s most trusted real estate advisory brand,
+        built on long-term relationships.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="py-20 bg-dark text-white text-center">
+  <h2 class="text-3xl font-bold mb-4">
+    Ready to Take the Next Step?
+  </h2>
+  <p class="text-gray-300 mb-6">
+    Connect with our experts and explore the right property for you.
+  </p>
+  <a href="contact.html"
+     class="inline-block bg-primary text-white px-8 py-3 rounded-lg
+            transition hover:bg-blue-700 hover:scale-105">
+    Contact Us
+  </a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-gray-300 py-6 text-center">
+  <p>© 2026 HomeVista Realty. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>
